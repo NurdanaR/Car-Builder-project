@@ -1,0 +1,34 @@
+##Builder Pattern with Clean Code Principles
+
+## Introduction
+This project demonstrates the Builder design pattern in Java using a Car class.
+The Builder pattern is useful when constructing complex objects step by step.
+
+## Implementation
+Car class contains private fields (`brand`, model, year, color, `automatic`).
+Car.Builder is a static inner class providing a clean way to build Car objects.
+Method chaining (`return this`) improves readability.
+Car is immutable since all fields are final.
+
+## Clean Code Principles Applied
+Meaningful Names – clear method names (`brand()`, model(), `color()`).
+Small Functions – each builder method does exactly one thing: sets one field.
+Immutability – the final Car object cannot be changed after construction.
+Readability – method chaining makes object creation look like natural language.
+Single Responsibility – Car stores data, Builder handles construction.
+
+## Example Usage
+```java
+Car car = new Car.Builder()
+    .brand("Toyota")
+    .model("Corolla")
+    .year(2022)
+    .color("White")
+    .automatic(true)
+    .build();
+
+System.out.println(car);
+
+
+Nurdana Moldabay
+Educational project demonstrating Builder Pattern + Clean Code.
